@@ -1,0 +1,14 @@
+[
+{
+        $match:{
+            "_id.coinName": { $in : [#foreach( $coin in $coins ) "${coin}" #if( $foreach.hasNext ), #end #end ]  },
+            "_id.startTime" : { $gte :  ${start} },
+            "_id.finishTime": { $lte :  ${finish} }
+        }
+},
+{
+        $project : {
+            _id:0, "name": "$_id.coinName", "rank": "$cmcrank.max", "price_max": "$price.max", "price_min": "$price.min"
+        }
+    }
+]

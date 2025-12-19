@@ -1,0 +1,17 @@
+spring:
+    data:
+        mongodb:
+            uri: mongodb+srv://dileepkotte:dileep@findwork.b2r26.mongodb.net/myFirstDatabase?retryWrites=true&w=majority
+            database: decadecrypto
+server:
+  port: 8082
+
+jwt:
+  secret: Dileepkodfasfasfadfadttegmasafdasfadfail1234134
+
+email:
+  server: smtp-relay.sendinblue.com
+  username: dileepkotte45298@gmail.com
+  password: IpnKJwTM14gcQDj6
+
+  

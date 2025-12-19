@@ -1,0 +1,18 @@
+Hi ${tofirstName},
+
+    ${fromfirstName} given call for this ${coin}.
+
+            ----------------------------
+            | Target1  |  ${target1}   |
+            |          |               |
+            | Target2  |  ${target2}   |
+            |          |               |
+            | Target3  |  ${target3}   |
+            ----------------------------
+
+    Open App for more Information 
+
+ Thanks,
+ CryptoEarn
+
+
